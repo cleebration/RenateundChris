@@ -77,6 +77,7 @@ function newsletter(tag) {
   </div></section>`;
 }
 
+const VORSCHAUBILD = "https://cleebration-gallery-hub.vercel.app/media/renateundchris/gemeinsam-buecher.jpg"; // Auftrag 447
 function footer(rel = "") {
   const year = new Date().getFullYear();
   return `<footer class="site wrap">
@@ -87,10 +88,13 @@ function footer(rel = "") {
       <a href="${site.social.cleebration}" target="_blank" rel="noopener">cleebration.com</a>
     </div>
     <div class="cr">© ${year} Renate &amp; Chris Leeb · ${site.domain} · <a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></div>
+    <div class="cr kunstprojekt">Ein Kunstprojekt von <a href="https://www.cleebration.com" rel="noopener">cleebration</a></div>
   </footer>`;
 }
 
 function page({ title, desc, body, rel = "", bodyStyle = "", image = "", canonical = "", extraHead = "" }) {
+  // Auftrag 447: jede Seite mit Vorschaubild – ohne eigenes Bild das gemeinsame Bild der Startseite (Über uns/„Gemeinsam Bücher“)
+  if (!image) image = VORSCHAUBILD;
   return `<!doctype html><html lang="de"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
