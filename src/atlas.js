@@ -257,7 +257,7 @@
     }
     // babowalls.com: Mauern aus dem Galerie-Feed, die nach Datum oder Ortsname zu einem Tag passen (best effort)
     let MAUERN = [];
-    fetch("https://cleebration-gallery-hub.vercel.app/feed/sites/babowalls.de.json").then((r) => (r.ok ? r.json() : null)).then((j) => {
+    fetch("https://cleebration-gallery-hub.polished-fire-0af4.workers.dev/feed/sites/babowalls.de.json").then((r) => (r.ok ? r.json() : null)).then((j) => {
       const items = Array.isArray(j) ? j : (j && (j.items || j.galleries || j.entries)) || [];
       const norm = (t) => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
       for (const it of items) for (const d of DAYS) {

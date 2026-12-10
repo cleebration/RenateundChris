@@ -77,7 +77,7 @@ function newsletter(tag) {
   </div></section>`;
 }
 
-const VORSCHAUBILD = "https://cleebration-gallery-hub.vercel.app/media/renateundchris/gemeinsam-buecher.jpg"; // Auftrag 447
+const VORSCHAUBILD = "https://cleebration-gallery-hub.polished-fire-0af4.workers.dev/media/renateundchris/gemeinsam-buecher.jpg"; // Auftrag 447
 function footer(rel = "") {
   const year = new Date().getFullYear();
   return `<footer class="site wrap">
@@ -293,7 +293,7 @@ function buildAbout() {
 
 /* ---------- Dubbles (Galerie aus dem Galerie-Baukasten / gallery-hub) ---------- */
 // Bilder + Texte pflegt der Hub: cleebration-web/hubs/gallery-hub, Galerie „dubbles“, Site „renateundchris“.
-const GALLERY_FEED = "https://cleebration-gallery-hub.vercel.app/feed/sites/renateundchris.json";
+const GALLERY_FEED = "https://cleebration-gallery-hub.polished-fire-0af4.workers.dev/feed/sites/renateundchris.json";
 function buildDubbles() {
   const body = `<main class="wrap detailwrap dubbles-page">
     <section class="about dubbles-head">
@@ -310,7 +310,7 @@ function buildDubbles() {
     title: "Dubbles · Renate & Chris",
     desc: "70 Doppelbilder aus je einem Foto von Renate und Chris Leeb, 2018–2019.",
     canonical: `https://${site.domain}/dubbles`,
-    image: "https://cleebration-gallery-hub.vercel.app/media/renateundchris/dubble-52.jpg",
+    image: "https://cleebration-gallery-hub.polished-fire-0af4.workers.dev/media/renateundchris/dubble-52.jpg",
     extraHead: `<script type="module" src="/gallery-widget.js"></script>`,
     body,
   });
@@ -352,7 +352,7 @@ function buildWasWirMachen() {
     title: "Was wir machen · Renate & Chris",
     desc: "Gemeinsame Projekte von Renate und Chris Leeb: Bücher, Reisen, Dubbles, Essen & Trinken, Chor.",
     canonical: `https://${site.domain}/was-wir-machen`,
-    image: "https://cleebration-gallery-hub.vercel.app/media/renateundchris/gemeinsam-buecher.jpg",
+    image: "https://cleebration-gallery-hub.polished-fire-0af4.workers.dev/media/renateundchris/gemeinsam-buecher.jpg",
     extraHead: `<script type="module" src="/gallery-widget.js"></script>`,
     body,
   });
@@ -425,7 +425,7 @@ function buildDatenschutz() {
 
     <h2>4. Schriftarten (Google Fonts)</h2>
     <p>Zur einheitlichen Darstellung bindet diese Website die Schriftarten „Fraunces" und „Spline Sans Mono" über Google Fonts ein. Beim Aufruf der Seite wird dabei deine IP-Adresse an Server von Google (Google Ireland Limited bzw. Google LLC, USA) übertragen, damit die Schriften geladen werden können (Art. 6 Abs. 1 lit. f DSGVO – einheitliche, ansprechende Darstellung). Die Übermittlung in die USA stützt sich auf die EU-Standardvertragsklauseln. Mehr dazu: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
-    <p>Die Bilder der Seiten „Was wir machen“ und „Dubbles“ werden von unserem Medienserver bei Vercel Inc. (USA) geladen. Dabei wird deine IP-Adresse an Vercel übertragen, damit die Bilder ausgeliefert werden können (Art. 6 Abs. 1 lit. f DSGVO – Darstellung der Galerie). Die Übermittlung in die USA stützt sich auf die EU-Standardvertragsklauseln. Mehr dazu: <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">vercel.com/legal/privacy-policy</a>.</p>
+    <p>Die Bilder der Seiten „Was wir machen“ und „Dubbles“ werden von unserem Medienserver bei Cloudflare, Inc. (USA) geladen. Dabei wird deine IP-Adresse an Cloudflare übertragen, damit die Bilder ausgeliefert werden können (Art. 6 Abs. 1 lit. f DSGVO – Darstellung der Galerie). Die Übermittlung in die USA stützt sich auf die EU-Standardvertragsklauseln. Mehr dazu: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a>.</p>
 
     <h3>Reise-Atlas und Reise-Statistik</h3>
     <p>Der Reise-Atlas (/atlas) und die Reise-Statistik (/atlas/statistik) laden beim Aufruf Daten direkt von externen Diensten in deinen Browser; dabei wird deine IP-Adresse an den jeweiligen Anbieter übertragen (Art. 6 Abs. 1 lit. f DSGVO – Darstellung von Karte, Gelände, Wetter und Höhen):</p>
@@ -434,7 +434,7 @@ function buildDatenschutz() {
       <li>Höhenkacheln aus dem AWS-Open-Data-Programm „Terrain Tiles“ (Amazon Web Services, USA; <a href="https://registry.opendata.aws/terrain-tiles" target="_blank" rel="noopener">registry.opendata.aws/terrain-tiles</a>)</li>
       <li>Wetter- und Höhendaten von Open-Meteo (<a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">open-meteo.com</a>)</li>
       <li>die Programmbibliotheken MapLibre, MQTT.js und qrcode-generator über unpkg.com</li>
-      <li>die Mauer-Galerie von babowalls.com über unseren Galerie-Dienst bei Vercel Inc., USA (cleebration-gallery-hub.vercel.app), für die Querverweise „Dazu passend“</li>
+      <li>die Mauer-Galerie von babowalls.com über unseren Galerie-Dienst bei Cloudflare, Inc., USA (cleebration-gallery-hub.polished-fire-0af4.workers.dev), für die Querverweise „Dazu passend“</li>
       <li>nur wenn du die Musik einschaltest: Musikstücke von Wikimedia Commons (Wikimedia Foundation, USA; <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener">Datenschutzerklärung</a>) – freie Lizenzen, Nachweis im Atlas beim jeweiligen Stück</li>
     </ul>
     <p>Für die Steuerung mit dem Smartphone verbinden sich Bildschirm und Smartphone über öffentliche MQTT-Vermittlungsdienste (broker.emqx.io, broker.hivemq.com). Übertragen werden nur ein zufälliger Kopplungscode, Steuerbefehle und der angezeigte Stand (Tag, Ort) – keine Namen oder Konten.</p>
