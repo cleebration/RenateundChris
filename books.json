@@ -277,6 +277,33 @@
         }
       ],
       "genialokal": "https://www.genialokal.de/Suche/?q=9783757853082"
+    },
+    {
+      "slug": "erinnerungen-eines-zeitzeugen",
+      "title": "Erinnerungen eines Zeitzeugen",
+      "subtitle": "Jahrgang 1930",
+      "type": "biografie",
+      "contributors": [
+        {
+          "person": "chris",
+          "role": "herausgeber"
+        }
+      ],
+      "author": "Herbert Leeb",
+      "accent": "#3a2c22",
+      "accentInk": "#2a1f17",
+      "wash": "#efe6d6",
+      "cover": "/assets/covers/erinnerungen-eines-zeitzeugen.jpg",
+      "isbn": "978-3-605-09160-4",
+      "format": "Taschenbuch, 12 × 19 cm, 84 Seiten, 11 Fotos",
+      "year": 2026,
+      "price": 9.99,
+      "bodUrl": "https://buchshop.bod.de/erinnerungen-eines-zeitzeugen-herbert-leeb-9783605091604",
+      "blurb": "Wien, 1935: Ein fünfjähriger Bub sitzt auf dem Pferdefuhrwerk, das die Familie in die Gemeindebauten von Favoriten bringt. Von dort erzählt Herbert Leeb, Jahrgang 1930, sein Leben — vom Wasserturm, der zum täglichen Wegweiser wird, über den „Anschluss“ 1938 und die Kriegsjahre bis zum mühsamen Wiederaufbau, zur Lehre und zum Weg vom Lehrbub zum Konstrukteur. Es sind die kleinen, genauen Erinnerungen, die diese Lebensgeschichte tragen: der erste Schultag, die Freunde Maurer und Schlosser, die Reise ins ferne Hannover, die erste Liebe. Mit leisem Humor und ohne Pathos wird ein ganzes Jahrhundert österreichischer Alltagsgeschichte lebendig — aufgezeichnet 2002, herausgegeben von seinem Sohn Chris H. Leeb.",
+      "bio": "Herbert Leeb wurde 1930 in Bad Ischl geboren und wuchs in Wien-Favoriten auf. Kindheit und Jugend erlebte er in der Zeit des „Anschlusses“ und des Zweiten Weltkriegs; später wurde er Konstrukteur. 2002 hielt er seine Erinnerungen schriftlich fest. Herausgegeben werden sie von seinem Sohn Chris H. Leeb.",
+      "related": [
+        "im-schatten-eines-mangobaumes"
+      ]
     }
   ]
 }

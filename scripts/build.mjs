@@ -240,7 +240,8 @@ function buildBook(b) {
         <div class="buy-label">Überall erhältlich</div>
         <div class="buys">${shopButtons(b)}</div>
         ${metaRow(b)}
-        <div class="origin"><div class="h">Wie alles begann</div><p>${esc(b.origin)}</p></div>
+        ${b.origin ? `<div class="origin"><div class="h">Wie alles begann</div><p>${esc(b.origin)}</p></div>` : ""}
+        ${b.bio ? `<div class="origin"><div class="h">Über den Autor</div><p>${esc(b.bio)}</p></div>` : ""}
       </div>
     </article>
     ${relatedBlock(b)}
